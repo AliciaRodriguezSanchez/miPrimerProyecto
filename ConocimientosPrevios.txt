@@ -1,4 +1,5 @@
 
-- Conocimeinetos en front : llevo años trabajando en este stack,  sobre todo con React
+- Conocimientos en front : llevo años trabajando en este stack,  sobre todo con React
+- Conocimeinetos en Git : desde que estoy trabajando como programador siempre hemos trabajado con control de versiones 
 
 
