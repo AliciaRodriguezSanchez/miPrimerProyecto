@@ -1,0 +1,27 @@
+JavaScript 
+
+* HTML5/CSS3 + JS con el fin de consumir tu propia API (fetch/axios, JSON, manejo de formularios).
+* framework Angular.
+
+Node.js + Express (backend)
+
+* Crear APIs REST .
+* Manejar errores globalmente, logging, validación de inputs.
+* Implementar autenticación/autorización.
+
+MySQL (bases de datos)
+
+* Modelar esquemas relacionales.
+* Escribir consultas SQL complejass.
+* Integrar MySQL con Node.
+
+Arquitectura y calidad
+
+* Organizar el proyecto en capas: rutas → controladores → servicios → repositorios.
+* Testing básico con Jest/Mocha (tests unitarios de servicios y rutas).
+* Uso fluido de Git (branches, PRs, resolución de conflictos).
+
+Seguridad y despliegue
+
+* Configurar variables de entorno, logs, manejo de NODE\_ENV.
+* Desplegar una app Node+Express+MySQL .
